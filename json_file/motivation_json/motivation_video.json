@@ -5,8 +5,24 @@
       "image_thumbnail": "https://heavenlife.github.io/Hanuman_Chalisa/motivation_wallpaper/motivation_video1_thumbnail1/thumbnail_1.webp",
       "image_url": "https://heavenlife.github.io/Hanuman_Chalisa/motivation_wallpaper/motivation_video1/motivation_video_1.mp4",
       "title": "",
-      "view": "199K",
-      "is_premium": false
+      "view": "59K",
+      "is_premium": true
+    },
+    {
+      "id": "video_02",
+      "image_thumbnail": "https://heavenlife.github.io/Hanuman_Chalisa/motivation_wallpaper/motivation_video1_thumbnail1/thumbnail_2.webp",
+      "image_url": "https://heavenlife.github.io/Hanuman_Chalisa/motivation_wallpaper/motivation_video1/motivation_video_2.mp4",
+      "title": "",
+      "view": "86K",
+      "is_premium": true
+    },
+    {
+      "id": "video_03",
+      "image_thumbnail": "https://heavenlife.github.io/Hanuman_Chalisa/motivation_wallpaper/motivation_video1_thumbnail1/thumbnail_3.webp",
+      "image_url": "https://heavenlife.github.io/Hanuman_Chalisa/motivation_wallpaper/motivation_video1/motivation_video_3.mp4",
+      "title": "",
+      "view": "245K",
+      "is_premium": true
     }
   ]
 }
